@@ -1,0 +1,32 @@
+[
+    {
+        "id": "user_6a1dbf953fb134.55252016",
+        "firstName": "RC",
+        "lastName": "Llano",
+        "email": "rcxtianvll@gmail.com",
+        "password": "$2y$10$P4LPHdklFf2VvI9uIOihMeQYEPZf7c1GsJzFqRAC94t0obbf1LuhS",
+        "company": "Artifiko",
+        "workspace": "Main Branch",
+        "location": "UMTC Visayan Campus",
+        "currency": "",
+        "jobTitle": "Owner",
+        "phone": "091234567890",
+        "timezone": "",
+        "createdAt": "2026-06-01T17:21:25+00:00"
+    },
+    {
+        "id": "user_6a28dc668d2633.89534315",
+        "firstName": "John",
+        "lastName": "Doe",
+        "email": "test@example.com",
+        "password": "$2y$10$Tv5Y0EpTVGMpX2DWo78\/vuFUDWcA4.AjHUMSh2X9D8gXx4cudcxoi",
+        "company": "TestCo",
+        "workspace": "TestWorkspace",
+        "location": "USA",
+        "currency": "USD",
+        "jobTitle": "Manager",
+        "phone": "1234567890",
+        "timezone": "UTC",
+        "createdAt": "2026-06-10T03:39:18+00:00"
+    }
+]

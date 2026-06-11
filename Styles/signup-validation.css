@@ -1,0 +1,97 @@
+.input-group.has-error input {
+  border-color: #e57373;
+  background: #fffafa;
+}
+
+.input-group.has-error input:focus {
+  border-color: #d32f2f;
+}
+
+.field-feedback {
+  display: none;
+  margin-top: 8px;
+  font-size: 12px;
+  line-height: 1.45;
+  color: #b71c1c;
+  font-weight: 500;
+}
+
+.field-feedback.is-visible {
+  display: block;
+}
+
+.field-feedback.is-hint {
+  display: block;
+  color: #888;
+  font-weight: 400;
+}
+
+.password-strength {
+  margin-top: 10px;
+}
+
+.password-strength-bar {
+  height: 4px;
+  border-radius: 4px;
+  background: #e8e8e6;
+  overflow: hidden;
+  margin-bottom: 6px;
+}
+
+.password-strength-bar span {
+  display: block;
+  height: 100%;
+  width: 0;
+  border-radius: 4px;
+  transition: width 0.25s ease, background 0.25s ease;
+}
+
+.password-strength-text {
+  font-size: 12px;
+  color: #666;
+  font-weight: 500;
+}
+
+.strength-weak .password-strength-bar span {
+  background: #e57373;
+}
+
+.strength-weak .password-strength-text {
+  color: #c62828;
+}
+
+.strength-medium .password-strength-bar span {
+  background: #ffb74d;
+}
+
+.strength-medium .password-strength-text {
+  color: #e65100;
+}
+
+.strength-strong .password-strength-bar span {
+  background: #66bb6a;
+}
+
+.strength-strong .password-strength-text {
+  color: #2e7d32;
+}
+
+.strength-none .password-strength-bar span {
+  background: transparent;
+}
+
+.form-summary-error {
+  padding: 12px 14px;
+  border-radius: 12px;
+  font-size: 13px;
+  font-weight: 500;
+  margin-bottom: 18px;
+  line-height: 1.5;
+  background: #fff5f5;
+  border: 1px solid #fcc;
+  color: #a33;
+}
+
+.form-summary-error[hidden] {
+  display: none;
+}
